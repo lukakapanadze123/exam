@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+.center a {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.center a:hover {
+  color: #5f9ea0; 
+}
+
+
+
+.wrapper {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 25px 10%;
+  border-bottom: 1px solid rgb(220,220,220);
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.left h1 {
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+
+.left p {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.center {
+  display: flex;
+  gap: 22px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-self: center;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  background: teal;
+  border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section {
+  display: flex;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+.card {
+  background: white;
+  width: 1100px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 0.8fr;
+  gap: 40px;
+}
+
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.month {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.month button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  color: gray;
+  font-size: 14px;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.days p {
+  text-align: center;
+  padding: 8px;
+}
+
+.active {
+  background: #2f7d7d;
+  color: white;
+}
+
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.times {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.times button {
+  padding: 12px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+}
+
+.on {
+  background: #2f7d7d;
+  color: white;
+  border: none;
+}
+
+.link {
+  color: #2f7d7d;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.next {
+  background: black;
+  color: white;
+  padding: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact {
+  background: #59bdbd;
+  padding: 80px 0;
+}
+
+.contact-wrapper {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: black;
+}
+
+.contact-info h2 {
+  font-size: 36px;
+  letter-spacing: 5px;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.contact-details {
+  margin-top: 12px;
+}
+
+.email {
+  margin-top: 18px;
+}
+
+
+.socials {
+  display: flex;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.social {
+  width: 18px;
+  height: 18px;
+  background: black;
+  border-radius: 50%;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  max-width: 420px;
+  justify-self: center;
+}
+
+
+
+.name-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 13px;
+}
+
+.field input,
+.field textarea {
+  border: 2px solid black;
+  padding: 10px;
+  background: transparent;
+  font-size: 13px;
+}
+
+.field textarea {
+  min-height: 110px;
+  resize: none;
+}
+
+
+.contact-form button {
+  align-self: flex-end;
+  padding: 12px 36px;
+  background: black;
+  color: white;
+  border: 1px solid black;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: white;
+  color: black;
+}
+
+
+
+
+
+
+
+
+
